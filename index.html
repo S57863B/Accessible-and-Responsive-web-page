@@ -9,26 +9,29 @@
 <body>
     <header>
         <!-- Navigation bar with logo and links -->
-        <nav class="nav-container" role="navigation">
+        <nav class="nav-container" role="navigation" aria-label="Main Navigation">
+            <div class="logo" role="img">
+                <img src="https://static1.squarespace.com/static/66f1726a0ddccb513b3995d0/t/66f2cdef29959544e9212d22/1767738200845/" alt="Café Logo">
+            </div>
             <ul class="nav-menu" role="menubar">
-                <li role="img" class="logo"><img src="https://static1.squarespace.com/static/66f1726a0ddccb513b3995d0/t/66f2cdef29959544e9212d22/1767738200845/" alt="Café Logo"></li>
-                <li role="menuitem">Home</li>
-                <li role="menuitem">Store</li>
-                <li role="menuitem">FAQ</li>
-                <li role="menuitem">Contact us</li>
+                <li role="menuitem" class="nav-button">Home</li>
+                <li role="menuitem" class="nav-button">Store</li>
+                <li role="menuitem" class="nav-button">FAQ</li>
+                <li role="menuitem" class="nav-button">Contact us</li>
             </ul>
+            <div style="width:50px;" class="nav-spacer" aria-hidden="true"></div>
         </nav>
     </header>
 
     <!-- Hero section with floating image -->
-    <section class="hero" role="banner">
+    <section class="hero" role="banner" aria-label="Welcome to Meow Café">
         <h1>Welcome to our Café</h1>
         <p>Sometimes our baristas say 'meow'</p>
     </section>
 
     <!-- Main content, 3 sections with images -->
     <main>
-        <div class="moveDivLeft">
+        <div class="moveDivLeft" aria-label="Photo gallery of our cats">
             <div class="slider">
                 <img src="https://npr.brightspotcdn.com/7b/18/20c3f4cb4ff787b68880eca61638/catsmeowcafe-bollinger07.jpg" alt="Cats in café">
                 <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/75/d9/e8/this-is-johnny-a-sweet.jpg?w=1200&h=-1&s=1" alt="Cats in café">
@@ -36,13 +39,13 @@
                 <img src="https://images.squarespace-cdn.com/content/v1/59014ed8db29d637250fa476/1505638098078-XTTK0YX19ZR9QMVM6CRO/IMG_1040.JPG" alt="Cats in café">
             </div>
         </div>
-        <div>
+        <div class="text-block">
             <h2>About us</h2>
             <p>We are a cat café located in the heart of the city. Our mission is to provide a cozy and welcoming space for cat lovers
             to enjoy delicious coffee and spend time with our resident cats. We believe that spending time with cats can bring joy and
             relaxation to people's lives, and we strive to create a community where both cats and humans can thrive.</p>
         </div>
-            <div class="moveDivRight">
+            <div class="moveDivRight" aria-label="Photo gallery of cat breeds">
                 <div class="sliderReverse">
                 <img src="https://img2.10bestmedia.com/Images/Photos/423614/Cat-Cafe-Maui_54_990x660.jpg?auto=webp&width=3840&quality=75" alt="Cat breeds">
                 <img src="https://offloadmedia.feverup.com/secretseattle.co/wp-content/uploads/2024/02/26110911/ABP09703-2-1024x683.jpg" alt="Cat breeds">
@@ -50,14 +53,14 @@
                 <img src="https://www.catcafelounge.com/uploads/8/0/8/6/80861148/editor/catcafelounge-march19-21-byericadanger_1.jpg?1670534263" alt="Cat breeds">
             </div>
         </div>
-        <div>
+        <div class="text-block">
             <h2>Meet Our Famous Cats</h2>
             <p>Our café is home to many wonderful cats, each with their own unique personality and story. They bring joy and laughter to everyone who visits.
             From playful kittens to wise senior cats, our furry friends are always ready to greet you with a purr and a cuddle. Come meet our famous cats and 
             experience the magic of our café for yourself!
             </p>
         </div>
-            <div class="moveDivLeft">
+            <div class="moveDivLeft" aria-label="Photo gallery of our menu">
                 <div class="slider">
                 <img src="https://www.baconismagic.ca/wp-content/uploads/2019/08/Traditional-French-foods.jpg" alt="Menu list">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3_7Scyc4pAY700vN0w2pUwdnd4TJYT-YD0g&s" alt="Menu list">
@@ -65,7 +68,7 @@
                 <img src="https://assets.epicurious.com/photos/629f98926e3960ec24778116/4:3/w_4658,h_3493,c_limit/BubbleTea_RECIPE_052522_34811.jpg" alt="Menu list">
             </div>
         </div>
-        <div> 
+        <div class="text-block"> 
             <h2>Our Menu</h2>
             <p>Our menu features a variety of delicious coffee and tea options, as well as a selection of pastries and snacks. We use high-quality ingredients 
             to create our beverages, and we are always experimenting with new flavors and combinations. Whether you're in the mood for a classic latte or 
@@ -103,14 +106,14 @@
         <div class="footer-content">
             <p>&copy; 2026 Meow Café. All rights reserved.</p>
             <ul class="footer-links">
-                 <li>About</li>
-                 <li>Contact</li>
-                <li>Privacy</li>
+                 <li><a href="#" aria-label="Read more about us">About</a></li>
+                 <li><a href="#" aria-label="Contact us">Contact</a></li>
+                <li><a href="#" aria-label="View our privacy policy">Privacy</a></li>
             </ul>
              <div class="socials">
-                 <a href="#">FB</a>
-                 <a href="#">TW</a>
-                 <a href="#">IG</a>
+                 <a href="#" aria-label="Follow us on Facebook">FB</a>
+                 <a href="#" aria-label="Follow us on Twitter">TW</a>
+                 <a href="#" aria-label="Follow us on Instagram">IG</a>
              </div>
         </div>
     </footer>
