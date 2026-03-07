@@ -22,13 +22,11 @@
 
     <!-- Hero section with floating image -->
     <section class="hero" role="banner">
-        <img src="" alt="background image of cat with coffee">
-        <img src="" alt="Café Logo">
         <h1>Welcome to our Café</h1>
         <p>Sometimes our baristas say 'meow'</p>
     </section>
 
-    <!-- Main content, 3 sections with images and text and 1 section with image -->
+    <!-- Main content, 3 sections with images -->
     <main>
         <div class="moveDivLeft">
             <div class="slider">
@@ -76,13 +74,29 @@
     </main>
 
     <!-- Feedback form -->
-    <section class="inputSection" role="form">
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name">
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email">
-        <button type="submit">Submit</button>
-    </section>
+<section class="inputSection" role="form">
+    <div class="form-container">
+        <h3>Leave a Feedback</h3>
+        <p>We'd love to hear about your visit!</p>
+        
+        <form id="reviewForm">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                <span class="error-msg">Please enter a valid email address</span>
+            </div>
+            <div class="form-group">
+                <label for="message">Your Review</label>
+                <textarea id="message" name="message" rows="4" placeholder="How was your coffee?" required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Post Feedback</button>
+        </form>
+    </div>
+</section>
 
     <!-- Footer, list of links -->
     <footer>
